@@ -1,0 +1,43 @@
+:root {
+  --navy: #0b1f3a;
+  --accent: #4da3ff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212;
+  color: #e5e5e5;
+}
+
+/* Navbar */
+.bg-navy {
+  background-color: var(--navy) !important;
+}
+.text-accent {
+  color: var(--accent) !important;
+}
+
+/* Hero Section with Background Image */
+.hero {
+  height: 60vh;
+  background: url('assets/images/bg.jpg') no-repeat center center/cover;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 58, 0.7); /* navy overlay */
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+}
+.card-title {
+  font-weight: 600;
+}
